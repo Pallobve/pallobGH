@@ -14,6 +14,7 @@ import {
   captionsSchema,
 } from "./templates/Captions";
 import { sampleWords } from "./sampleCaptions";
+import { V02_DURATION, V02_FPS, V02Edit } from "./projects/V02Edit";
 import {
   BanglaGlowCaptions,
   banglaGlowSchema,
@@ -116,6 +117,17 @@ export const RemotionRoot: React.FC = () => {
           />
         </Folder>
       ))}
+      {/* Client edits */}
+      <Folder name="Projects">
+        <Composition
+          id="V02-BrutalTruth"
+          component={V02Edit}
+          durationInFrames={V02_DURATION}
+          fps={V02_FPS}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
       {/* Pollob's Bangla caption style (learned from V 02). 9:16 only. */}
       <Composition
         id="BanglaGlowCaptions-Reel"
