@@ -10,6 +10,7 @@ Claude writes the animation as code, and Remotion turns the code into an MP4.
 | `KineticText` | Big words slam in one by one. Put `*stars*` around a word to make it yellow. | Reel, Wide |
 | `LogoReveal` | Colour circles burst, brand name rises letter by letter, line + tagline. Optional logo PNG. | Reel, Wide |
 | `Captions` | Word-by-word Banglish/English captions, active word pops in yellow. Optional background video. | Reel, Wide |
+| `BanglaGlowCaptions` | Pollob's own Bangla caption style: thin font, 2 lines, lavender tint, word-by-word blur-fade. See `STYLE-bangla-glow-captions.md`. | Reel |
 | `LowerThird` | Name + title card for interviews/podcasts. Can render on a transparent background. | Reel, Wide |
 
 Every template has two versions: `-Reel` (1080x1920) and `-Wide` (1920x1080).

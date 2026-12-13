@@ -14,6 +14,11 @@ import {
   captionsSchema,
 } from "./templates/Captions";
 import { sampleWords } from "./sampleCaptions";
+import {
+  BanglaGlowCaptions,
+  banglaGlowSchema,
+  calculateBanglaGlowMetadata,
+} from "./templates/BanglaGlowCaptions";
 
 // Every template exists in two sizes:
 //   Reel  = 1080x1920 (9:16) for Reels / TikTok / Shorts
@@ -111,6 +116,46 @@ export const RemotionRoot: React.FC = () => {
           />
         </Folder>
       ))}
+      {/* Pollob's Bangla caption style (learned from V 02). 9:16 only. */}
+      <Composition
+        id="BanglaGlowCaptions-Reel"
+        component={BanglaGlowCaptions}
+        schema={banglaGlowSchema}
+        calculateMetadata={calculateBanglaGlowMetadata}
+        durationInFrames={160}
+        fps={24}
+        width={1080}
+        height={1920}
+        defaultProps={{
+          phrases: [
+            {
+              main: "আপনি ভালো থাকলে",
+              sub: "এটার জন্য খুশি হয়",
+              startMs: 200,
+              subStartMs: 1400,
+              endMs: 2750,
+            },
+            {
+              main: "আপনি যদি খারাপ থাকেন",
+              sub: "আপনার যদি পতন হয়",
+              startMs: 3000,
+              subStartMs: 4600,
+              endMs: 5950,
+            },
+          ],
+          font: "Anek Bangla",
+          mainWeight: 400,
+          subWeight: 600,
+          mainSize: 102,
+          subSize: 68,
+          centerY: 0.67,
+          textColor: "#FFFFFF",
+          tint: "#9EA9FF",
+          wordGapMs: 90,
+          videoFile: "",
+          imageFile: "ref/v02-clean.jpg",
+        }}
+      />
     </>
   );
 };
