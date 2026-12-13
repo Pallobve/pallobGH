@@ -102,7 +102,7 @@ export const RemotionRoot: React.FC = () => {
             height={height}
             defaultProps={{
               name: "Victor Saha",
-              title: "Founder & Storyteller",
+              title: "Entrepreneur",
               accent: brand.accent,
               boxColor: "#111111",
               textColor: brand.text,
